@@ -1,0 +1,19 @@
+Moxon antenna for 433.650 MHz
+Copyright (c) 2026 Alexandr Tyshchenko
+
+This repository is dual-licensed by content type.
+
+Hardware design files and documentation
+  Paths: stl/, step/, variants/, docs/, images/, README.md, README.uk.md, CHANGELOG.md
+  Licence: CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)
+  Full text: LICENSES/CERN-OHL-P-2.0.txt
+
+Software
+  Paths: cad/
+  Licence: MIT
+  Full text: LICENSES/MIT.txt
+
+Source location: https://github.com/AlexandrTyshchenko/antenna-moxon-433
+
+This design is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
